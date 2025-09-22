@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": "../../../học web"
+	},
+	{
+		"path": "../.."
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "TH"
+  }
+}
